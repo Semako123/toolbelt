@@ -153,5 +153,3 @@ docs/
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — system design, critical data flows, Squad API integration, AI signal design
 - [`docs/DEMO_RUNBOOK.md`](docs/DEMO_RUNBOOK.md) — step-by-step pitch script with recovery lines
 - [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) — Vercel deployment and production checklist
-- [`04_claude_code_briefing.md`](04_claude_code_briefing.md) — full architecture decisions, Squad API details, scoring algorithms
-- [`05_page_specification.md`](05_page_specification.md) — every route, priority tier, layout, and data sources
